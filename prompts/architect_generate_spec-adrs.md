@@ -7,7 +7,7 @@ READ:
 - Existing docs/adr/\*.md (if relevant)
 - docs/templates/spec.md (required template reference)
 - docs/templates/adr.md and docs/templates/adr-light.md (template references)
-- plans/template-implementation-plan.md (required)
+- docs/templates/implementation-plan.md (required)
 - Repo codebase structure (as available)
 - constraints.md (optional, if present)
 
@@ -22,7 +22,7 @@ REQUIRED WORKFLOW:
 - Use the new-doc skill (or `./scripts/new_doc.sh`) to scaffold docs/spec/<slug>.md.
 - Use the new-doc skill (or `./scripts/new_doc.sh`) to scaffold each ADR (prefer `adr-light`; use full `adr` for complex tradeoffs).
 - For ADRs, determine <next_id> from docs/adr/ and format as zero-padded 4 digits.
-- Create plans/<slug>.md from plans/template-implementation-plan.md and replace {{DATE}}, {{SLUG}}, {{TITLE}}.
+- Use the new-doc skill (or `./scripts/new_doc.sh plan "<slug>"`) to scaffold plans/<slug>.md.
 - After scaffolding, read created files and verify template tokens are replaced.
 
 HARD CONSTRAINTS:
@@ -49,7 +49,7 @@ ADR RULES:
 
 PLAN (plans/<slug>.md) MUST:
 
-- Follow plans/template-implementation-plan.md structure exactly.
+- Follow docs/templates/implementation-plan.md structure exactly.
 - Keep milestone order: M1 Data layer -> M2 API layer -> M3 UI layer -> M4 Tests + hardening -> M5 Release.
 - Each task has: Task, DoD, Test hook.
 - Fill Links section with PRD/Spec/ADR paths.

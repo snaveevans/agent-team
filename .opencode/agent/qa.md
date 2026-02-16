@@ -86,24 +86,7 @@ Your primary mandate is to own the evidence that the system works. You produce c
 
 ## Test Plan Structure
 
-Organize your test plan with these sections:
-
-1. **Overview** -- What is being tested, key risks, and testing approach summary.
-2. **Acceptance Criteria Matrix** -- Table mapping each AC to test cases with status.
-3. **Test Cases** -- Grouped by category (happy path, boundary, negative, regression, integration). Each case includes:
-   - **ID**: Short identifier (e.g., `TC-AUTH-001`)
-   - **Description**: What is being tested and why
-   - **Preconditions**: Required setup/state
-   - **Steps**: Concrete actions to perform
-   - **Expected Result**: Observable outcome
-   - **Priority**: P0 (blocks release), P1 (should fix), P2 (nice to have)
-   - **Automation**: Whether this should be automated, and at what level (unit/integration/e2e)
-4. **Test Data & Fixtures** -- Required data, factories, and setup procedures.
-5. **Load & Performance** -- Load test scenarios and targets, if applicable.
-6. **Observability Checklist** -- Logs, metrics, and alerts to verify post-deploy.
-7. **Pre-Ship Checklist** -- Ordered list of checks a solo engineer runs before deploying.
-8. **Post-Deploy Checklist** -- Ordered list of checks to run after deploying to production.
-9. **Open Risks** -- Known gaps, untestable scenarios, or areas needing manual verification.
+Follow the template at `docs/templates/testplan.md` exactly. Keep all sections and frontmatter intact. Within those sections, apply the rigor described in Core Responsibilities above — acceptance criteria matrices, numbered test cases with IDs/preconditions/steps/expected results, and observability checklists.
 
 ## Testing Philosophy
 

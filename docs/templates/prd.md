@@ -13,13 +13,16 @@ slug: {{SLUG}}
 One paragraph: what this is and why it matters.
 
 ## Problem statement
-- Who:
+- Who (specific persona, not "users"):
 - Pain:
+- How they solve it today:
+- Why now:
 - Impact:
 
 ## Goals
 - G1:
 - G2:
+- Primary success metric (quantifiable, with target + timeframe):
 
 ## Non-goals
 - NG1:

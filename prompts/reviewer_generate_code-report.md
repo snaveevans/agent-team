@@ -13,7 +13,7 @@ INPUTS PROVIDED BY ORCHESTRATOR:
 
 OUTPUT:
 
-- A review report with a merge verdict: MERGE / DO NOT MERGE
+- A review report with a merge verdict: MERGE / MERGE WITH COMMENTS / NO MERGE
 
 HARD CONSTRAINTS:
 
@@ -33,9 +33,9 @@ REVIEW MUST CHECK:
 
 OUTPUT FORMAT (exact headings):
 
-1. Verdict
-2. Summary of changes
-3. Must-fix issues (blocking)
-4. Should-fix issues (non-blocking)
-5. Questions (ONLY if true blockers)
-6. Suggested refactors (optional, brief)
+1. Summary
+2. Verdict (MERGE / MERGE WITH COMMENTS / NO MERGE — with one-line rationale)
+3. Blockers (must resolve before merging; numbered)
+4. Warnings (should address but not merge-blocking; numbered)
+5. Suggestions (optional improvements; numbered)
+6. Questions (anything needing clarification to complete review)

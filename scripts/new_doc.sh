@@ -13,11 +13,15 @@ EXTRA="${3:-}"
 
 if [[ -z "${TYPE}" || -z "${SLUG}" ]]; then
   echo "Usage: $0 <type> <slug-or-title> [extra]"
-  echo "Types: opportunity prd spec adr adr-light testplan runbook postmortem threat-model"
+  echo "Types: opportunity prd spec adr adr-light testplan runbook postmortem threat-model retro plan"
   exit 1
 fi
 
-TEMPLATE="docs/templates/${TYPE}.md"
+if [[ "${TYPE}" == "plan" ]]; then
+  TEMPLATE="docs/templates/implementation-plan.md"
+else
+  TEMPLATE="docs/templates/${TYPE}.md"
+fi
 if [[ ! -f "${TEMPLATE}" ]]; then
   echo "Template not found: ${TEMPLATE}"
   exit 1
@@ -51,6 +55,12 @@ case "${TYPE}" in
     ;;
   threat-model)
     OUT="docs/security/${safe_slug}-threat-model.md"
+    ;;
+  retro)
+    OUT="docs/retro/${today}-${safe_slug}.md"
+    ;;
+  plan)
+    OUT="plans/${safe_slug}.md"
     ;;
   *)
     echo "Unknown type: ${TYPE}"

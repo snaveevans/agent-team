@@ -5,7 +5,7 @@ READ:
 
 - docs/spec/<slug>.md (required)
 - docs/adr/\* relevant to <slug>
-- plans/<slug>.md (required; follows plans/template-implementation-plan.md)
+- plans/<slug>.md (required; follows docs/templates/implementation-plan.md)
 - docs/templates/runbook.md (if runbook updates are needed)
 - Repo codebase + existing patterns
 

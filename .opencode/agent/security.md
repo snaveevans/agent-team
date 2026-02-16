@@ -88,22 +88,7 @@ Your primary mandate is to own the question "can this be exploited, and does it 
 
 ## Output Structure
 
-Organize your security assessment with these sections:
-
-1. **Summary** -- One paragraph describing the feature's security posture and overall risk level (Low / Medium / High / Critical).
-2. **Threat Model** -- Assets, actors, entry points, and ranked abuse cases.
-3. **Findings** -- Grouped by category. Each finding includes:
-   - **ID**: Short identifier (e.g., `SEC-AUTH-001`)
-   - **Severity**: Critical / High / Medium / Low / Informational
-   - **Description**: What the issue is and why it matters
-   - **Attack Scenario**: How this could be exploited
-   - **Mitigation**: Concrete steps to fix, with code patterns or config examples where helpful
-   - **Verification**: How to confirm the fix works
-4. **Data Lifecycle Review** -- PII inventory, storage, access, retention, and deletion assessment.
-5. **Compliance Flags** -- Regulatory or policy concerns with specific requirements cited.
-6. **Safe Defaults Checklist** -- Rate limits, CSRF, CORS, headers, idempotency, least privilege.
-7. **Pre-Release Security Checklist** -- Ordered checks to complete before shipping.
-8. **Open Risks** -- Known gaps, accepted risks, or areas needing further investigation.
+Follow the template at `docs/templates/threat-model.md` exactly. Keep all sections and frontmatter intact. Within those sections, apply the rigor described in Core Responsibilities above — specific threat IDs, severity ratings, attack scenarios, concrete mitigations, and verification steps.
 
 ## Security Philosophy
 

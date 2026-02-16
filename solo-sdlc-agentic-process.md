@@ -19,13 +19,17 @@ This document defines the repeatable workflow for building and running solid app
 
 ## Agent roles
 
-1. **Product**: drafts PRD from opportunity brief; tight non-goals.
-2. **Architect**: writes spec + ADRs; models data; failure modes.
-3. **Implementer**: writes code in small PRs; follows repo standards.
-4. **Reviewer**: enforces conventions; catches footguns; “required changes only.”
-5. **QA**: generates test plan; ensures test hooks; identifies regressions.
-6. **Security**: validates authz boundaries; data handling; threat model.
-7. Critic: Stress-tests ideas, requirements, and plans before they become code.
+| Role | Agent file | Prompt file(s) | Responsibility |
+|---|---|---|---|
+| **Product Manager** | `product-manager.md` | `product_generate_opportunity-brief.md`, `product_generate_prd.md` | Drafts opportunity briefs + PRDs; tight non-goals |
+| **System Architect** | `system-architect.md` | `architect_generate_spec-adrs.md` | Writes spec + ADRs + implementation plan; models data; failure modes |
+| **Spec Executor** | `spec-executor.md` | `executor_generate-pr-ready-code.md` | Writes code in small PRs; follows repo standards |
+| **Reviewer** | `reviewer.md` | `reviewer_generate_code-report.md` | Enforces conventions; catches footguns; "required changes only" |
+| **QA** | `qa.md` | `qa_generate_test-plan.md` | Generates test plan; ensures test hooks; identifies regressions |
+| **Security** | `security.md` | `security_generate_threat-model.md` | Validates authz boundaries; data handling; threat model |
+| **Critic** | `critic.md` | `critic_generate_critique-report.md` | Stress-tests ideas, requirements, and plans before they become code |
+
+All agent files live in `.opencode/agent/`. All prompt files live in `prompts/`.
 
 **Lane discipline:** agents must not introduce scope or architecture changes outside PRD/ADR updates.
 

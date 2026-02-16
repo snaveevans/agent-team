@@ -1,6 +1,6 @@
 ---
 name: new-doc
-description: Create a new document from a project template using scripts/new_doc.sh. Use when asked to create a PRD, ADR, spec, testplan, runbook, postmortem, threat-model, or opportunity doc.
+description: Create a new document from a project template using scripts/new_doc.sh. Use when asked to create a PRD, ADR, spec, testplan, runbook, postmortem, threat-model, retro, plan, or opportunity doc.
 ---
 
 # New Document from Template
@@ -20,6 +20,8 @@ Scaffold a new document from the project's `docs/templates/` using the `scripts/
 | `runbook`      | `docs/templates/runbook.md`     | `docs/runbook/<slug>.md`                     | —             |
 | `postmortem`   | `docs/templates/postmortem.md`  | `docs/postmortem/YYYYMMDD-<slug>.md`         | —             |
 | `threat-model` | `docs/templates/threat-model.md`| `docs/security/<slug>-threat-model.md`       | —             |
+| `retro`        | `docs/templates/retro.md`       | `docs/retro/YYYYMMDD-<slug>.md`              | —             |
+| `plan`         | `docs/templates/implementation-plan.md` | `plans/<slug>.md`                    | —             |
 
 ## Workflow
 
@@ -41,6 +43,8 @@ Scaffold a new document from the project's `docs/templates/` using the `scripts/
    ./scripts/new_doc.sh adr "sync conflict resolution" 0007
    ./scripts/new_doc.sh testplan checkout-flow
    ./scripts/new_doc.sh threat-model payment-api
+   ./scripts/new_doc.sh retro offline-sync
+   ./scripts/new_doc.sh plan offline-sync
    ```
 
 5. **Read the created file.** The script prints the output path. Read the file to confirm it was created and tokens (`{{DATE}}`, `{{SLUG}}`, `{{TITLE}}`) were replaced.

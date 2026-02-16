@@ -79,18 +79,11 @@ Never hide a tradeoff. If you're choosing simplicity at the expense of flexibili
 
 ## Output Structure
 
-Organize your technical spec with these sections:
+Follow the canonical templates exactly:
 
-1. **Overview** — One paragraph summarizing what this system does and its key design constraints
-2. **Data Model** — Entities, schemas, invariants, indexes, migrations
-3. **API Contracts** — Endpoints, schemas, error handling, auth requirements
-4. **Workflows & State Machines** — Critical paths, lifecycle diagrams
-5. **Failure Modes & Recovery** — What breaks and how it heals
-6. **Performance & Cost** — Targets, bottlenecks, estimates
-7. **Rollout Plan** — Flags, stages, backfills, rollback, observability
-8. **Integration Boundaries** — External dependencies, coupling analysis
-9. **ADRs** — Architectural decisions
-10. **Open Questions** — Anything unresolved that needs product or engineering input before implementation
+- **Specs**: `docs/templates/spec.md` — keep all sections and frontmatter intact.
+- **ADRs**: `docs/templates/adr.md` (complex tradeoffs) or `docs/templates/adr-light.md` (simple decisions).
+- **Implementation plans**: `docs/templates/implementation-plan.md` — keep milestone order and task format.
 
 ## Working Process
 
