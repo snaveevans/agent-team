@@ -52,6 +52,49 @@ The feature pipeline (defined in `solo-sdlc-agentic-process.md`, orchestrated vi
 - `docs/retro/` — retrospectives
 - `plans/` — implementation plans
 
+## Install (for LLM Agents)
+
+To add the agent-team system to an existing project:
+
+```bash
+# 1. Copy the agent configuration and skills
+cp -r .opencode/ /path/to/your/project/
+
+# 2. Copy the documentation templates
+cp -r docs/templates/ /path/to/your/project/docs/
+
+# 3. Copy the scripts
+cp -r scripts/ /path/to/your/project/
+
+# 4. Copy the prompts
+cp -r prompts/ /path/to/your/project/
+
+# 5. Create required directories in your project
+mkdir -p /path/to/your/project/{docs/{opportunity,prd,spec,adr,test,runbook,postmortem,security,retro},plans}
+```
+
+**Verification:** Check that `.opencode/skills/run-pipeline/SKILL.md` exists in your project.
+
+## Update (for LLM Agents)
+
+To sync the latest agent-team changes:
+
+```bash
+# 1. Pull latest changes from the agent-team repository
+git -C /path/to/agent-team pull origin main
+
+# 2. Re-copy updated components (preserving your existing docs)
+cp -r /path/to/agent-team/.opencode/ /path/to/your/project/
+cp -r /path/to/agent-team/docs/templates/ /path/to/your/project/docs/
+cp -r /path/to/agent-team/scripts/ /path/to/your/project/
+cp -r /path/to/agent-team/prompts/ /path/to/your/project/
+
+# 3. Check the changelog or git log for breaking changes
+git -C /path/to/agent-team log --oneline -10
+```
+
+**Note:** Never overwrite your project's `docs/` content (opportunity, prd, spec, etc.) - only update the templates and agent configuration.
+
 ## Quickstart
 
 ```bash
